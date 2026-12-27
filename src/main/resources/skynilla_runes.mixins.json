@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.example.runes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AnvilMixin",
+    "DisplayInvoker",
+    "FishingHookMixin",
+    "FurnaceMixin",
+    "BrushableMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
