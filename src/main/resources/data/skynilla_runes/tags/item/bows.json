@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft:bow",
+    {
+      "id": "hyperion:render",
+      "required": false
+    }
+  ]
+}
